@@ -1,1 +1,1 @@
-[Home](/wiki/)
+[Home](/gskorupa/signomix/wiki/)
