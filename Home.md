@@ -1,3 +1,3 @@
 Welcome to the signomix wiki!
 
-[Overall architecture]
+[Overall-architecture]
